@@ -42,6 +42,10 @@ Each case was encrypted and decrypted by hand, step by step, and the original pl
 | 4 | Special characters | `Omega#@` | 2 | 8 |
 | 5 | Numeric | `95642` | 3 | 9 |
 
+## Full report
+
+[Enhanced-Rail-Fence-Cipher-Report.pdf](Enhanced-Rail-Fence-Cipher-Report.pdf) has the full write-up: background on the classic cipher, the algorithm, both flowcharts, every test case worked step by step, and the evaluation.
+
 ## Flowcharts
 
 `flowcharts/` holds the encryption and decryption flowcharts. Open them in [draw.io / diagrams.net](https://app.diagrams.net/).
