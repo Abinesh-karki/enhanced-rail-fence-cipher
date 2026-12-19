@@ -1,0 +1,73 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.2 Chrome/134.0.6998.178 Electron/35.1.2 Safari/537.36" version="26.2.2">
+  <diagram name="Page-1" id="NogNCIW0PM8Qq6cXNqi_">
+    <mxGraphModel dx="1215" dy="876" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="FeHzzdEPayohJW90a2-R-2" target="FeHzzdEPayohJW90a2-R-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FeHzzdEPayohJW90a2-R-2" value="Start" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="350" y="30" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="FeHzzdEPayohJW90a2-R-4" target="yosBxqE22Ds74Hfr4xS3-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FeHzzdEPayohJW90a2-R-4" value="&lt;p data-pm-slice=&quot;0 0 []&quot;&gt;Input Plain Text &amp;amp; Depth&amp;nbsp;&lt;/p&gt;&lt;p data-pm-slice=&quot;0 0 []&quot;&gt;and key&lt;/p&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="320" y="140" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="yosBxqE22Ds74Hfr4xS3-1" target="yosBxqE22Ds74Hfr4xS3-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-1" value="Rail Fence Arrangement&amp;nbsp;&lt;div&gt;(Zig-Zag)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="330" y="230" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="yosBxqE22Ds74Hfr4xS3-2" target="yosBxqE22Ds74Hfr4xS3-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-2" value="&lt;div&gt;Read Row-Wise&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="320" y="320" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="yosBxqE22Ds74Hfr4xS3-4" target="yosBxqE22Ds74Hfr4xS3-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-4" value="Swap characters according to depth value" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="320" y="430" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="yosBxqE22Ds74Hfr4xS3-5" target="yosBxqE22Ds74Hfr4xS3-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-5" value="Convert to ASCII" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="310" y="540" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="yosBxqE22Ds74Hfr4xS3-6" target="yosBxqE22Ds74Hfr4xS3-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-6" value="Apply (ASCII + key) mod 128" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="310" y="670" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="yosBxqE22Ds74Hfr4xS3-7" target="yosBxqE22Ds74Hfr4xS3-8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-7" value="Perform XOR with key" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="310" y="800" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="yosBxqE22Ds74Hfr4xS3-8" target="yosBxqE22Ds74Hfr4xS3-9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-8" value="Convert ASCII to Characters" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="310" y="950" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="yosBxqE22Ds74Hfr4xS3-9" target="yosBxqE22Ds74Hfr4xS3-11" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-9" value="Output Ciphertext" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="310" y="1100" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="yosBxqE22Ds74Hfr4xS3-11" value="End" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="350" y="1240" width="120" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
